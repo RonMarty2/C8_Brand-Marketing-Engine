@@ -1,0 +1,89 @@
+{
+  "project_id": "healthy-snack-launch",
+  "offering": {
+    "type": "product",
+    "name": "Quinoa bar",
+    "description": "Packaged quinoa snack bar for busy urban families",
+    "price_band": "mid",
+    "lifecycle_stage": "launch"
+  },
+  "mie": {
+    "source_engine": "market-intelligence-engine",
+    "market_summary": "MIE found demand for practical snacks among urban families seeking healthier school and work options.",
+    "geography": "Bolivia urban centers",
+    "target_segments": [
+      {
+        "name": "busy urban families",
+        "needs": ["portable snacks", "clear nutritional value"],
+        "evidence_ids": ["MIE-EV-001"]
+      }
+    ],
+    "customer_pains": [
+      {
+        "text": "they need convenient snacks without feeling they are buying empty calories",
+        "evidence_ids": ["MIE-EV-002"]
+      }
+    ],
+    "competitors": [],
+    "channels_observed": [
+      {
+        "name": "Instagram",
+        "role": "discovery",
+        "evidence_ids": ["MIE-EV-004"]
+      },
+      {
+        "name": "health stores",
+        "role": "conversion",
+        "evidence_ids": ["MIE-EV-005"]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "MIE-EV-001",
+        "source": "MIE segment study",
+        "summary": "Urban families reported interest in healthier portable snacks."
+      },
+      {
+        "id": "MIE-EV-002",
+        "source": "MIE interviews",
+        "summary": "Parents described frustration with snacks perceived as empty calories."
+      },
+      {
+        "id": "MIE-EV-004",
+        "source": "MIE channel scan",
+        "summary": "Instagram is used for product discovery in the category."
+      },
+      {
+        "id": "MIE-EV-005",
+        "source": "MIE retail scan",
+        "summary": "Health stores are trusted conversion points for healthier snacks."
+      }
+    ]
+  },
+  "strategy": {
+    "source_engine": "strategy-business-engine",
+    "business_model": "packaged consumer product",
+    "strategic_objectives": ["launch a recognizable healthy snack brand"],
+    "differentiators": ["local quinoa origin with transparent nutrition"],
+    "constraints": [],
+    "growth_thesis": "win trust in a narrow healthy-snack niche before scaling distribution"
+  },
+  "operations": {
+    "source_engine": "operations-feasibility-engine",
+    "delivery_model": "batch production with retail distribution",
+    "capacity": "initial batches for two urban markets",
+    "geographic_scope": "La Paz and Santa Cruz",
+    "operational_constraints": []
+  },
+  "brand_preferences": {
+    "language": "es",
+    "forbidden_terms": [],
+    "tone_keywords": ["confiable", "practica"],
+    "visual_preferences": ["natural"]
+  },
+  "total_budget": "12000.00",
+  "currency": "USD",
+  "start_period": "2026-07",
+  "periods": 3
+}
+

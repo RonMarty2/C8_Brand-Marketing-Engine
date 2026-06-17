@@ -1,0 +1,13 @@
+[project]
+name = "brand-marketing-engine"
+version = "0.1.0"
+description = "REST service for branding, commercial positioning and marketing planning."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.118.0",
+  "uvicorn>=0.37.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+

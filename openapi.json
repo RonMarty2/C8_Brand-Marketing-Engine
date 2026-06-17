@@ -1,0 +1,1948 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "brand-marketing-engine",
+    "description": "Independent branding, commercial positioning and marketing planning service. It consumes MIE, strategy-business-engine and operations-feasibility-engine, and feeds simuladorPRO, academic-document-engine and defense-qa-engine.",
+    "contact": {
+      "name": "C8 Brand Marketing Engine"
+    },
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "tags": [
+          "system"
+        ],
+        "summary": "Health",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Health Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/brand/name-options": {
+      "post": {
+        "tags": [
+          "brand"
+        ],
+        "summary": "Name Options",
+        "operationId": "name_options_v1_brand_name_options_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BrandMarketingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NameOptionsResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/brand/identity-brief": {
+      "post": {
+        "tags": [
+          "brand"
+        ],
+        "summary": "Identity Brief",
+        "operationId": "identity_brief_v1_brand_identity_brief_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BrandMarketingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IdentityBriefResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/brand/logo-briefs": {
+      "post": {
+        "tags": [
+          "brand"
+        ],
+        "summary": "Logo Briefs",
+        "operationId": "logo_briefs_v1_brand_logo_briefs_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BrandMarketingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogoBriefsResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/marketing/mix": {
+      "post": {
+        "tags": [
+          "marketing"
+        ],
+        "summary": "Marketing Mix",
+        "operationId": "marketing_mix_v1_marketing_mix_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BrandMarketingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MarketingMixResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/marketing/channel-plan": {
+      "post": {
+        "tags": [
+          "marketing"
+        ],
+        "summary": "Channel Plan",
+        "operationId": "channel_plan_v1_marketing_channel_plan_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BrandMarketingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChannelPlanResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/marketing/promo-budget": {
+      "post": {
+        "tags": [
+          "marketing"
+        ],
+        "summary": "Promo Budget",
+        "operationId": "promo_budget_v1_marketing_promo_budget_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BudgetedMarketingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PromoBudgetResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/marketing/financial-handoff": {
+      "post": {
+        "tags": [
+          "marketing"
+        ],
+        "summary": "Financial Handoff",
+        "operationId": "financial_handoff_v1_marketing_financial_handoff_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BudgetedMarketingRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FinancialHandoffResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/marketing/audit": {
+      "post": {
+        "tags": [
+          "marketing"
+        ],
+        "summary": "Audit",
+        "operationId": "audit_v1_marketing_audit_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MarketingAuditRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuditResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AdapterPayload": {
+        "properties": {
+          "provider": {
+            "type": "string",
+            "title": "Provider"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model"
+          },
+          "prompt": {
+            "type": "string",
+            "title": "Prompt"
+          },
+          "constraints": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Constraints"
+          },
+          "metadata": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Metadata"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "provider",
+          "model",
+          "prompt",
+          "constraints",
+          "metadata"
+        ],
+        "title": "AdapterPayload"
+      },
+      "AdapterRequest": {
+        "properties": {
+          "enabled": {
+            "type": "boolean",
+            "title": "Enabled",
+            "default": false
+          },
+          "provider": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Provider",
+            "examples": [
+              "ideogram"
+            ]
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model",
+            "examples": [
+              "ideogram-v3"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "AdapterRequest"
+      },
+      "AuditCheck": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pass",
+              "warn",
+              "fail"
+            ],
+            "title": "Status"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code",
+          "status",
+          "message"
+        ],
+        "title": "AuditCheck"
+      },
+      "AuditResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pass",
+              "warn",
+              "fail"
+            ],
+            "title": "Status"
+          },
+          "checks": {
+            "items": {
+              "$ref": "#/components/schemas/AuditCheck"
+            },
+            "type": "array",
+            "title": "Checks"
+          },
+          "feeds": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Feeds"
+          },
+          "consumes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Consumes"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "status",
+          "checks",
+          "feeds",
+          "consumes",
+          "market_basis"
+        ],
+        "title": "AuditResponse"
+      },
+      "BrandMarketingRequest": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Project Id"
+          },
+          "offering": {
+            "$ref": "#/components/schemas/Offering"
+          },
+          "mie": {
+            "$ref": "#/components/schemas/MIEContext"
+          },
+          "strategy": {
+            "$ref": "#/components/schemas/StrategyContext"
+          },
+          "operations": {
+            "$ref": "#/components/schemas/OperationsContext"
+          },
+          "brand_preferences": {
+            "$ref": "#/components/schemas/BrandPreferences"
+          },
+          "adapter_request": {
+            "$ref": "#/components/schemas/AdapterRequest"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "offering",
+          "mie",
+          "strategy",
+          "operations"
+        ],
+        "title": "BrandMarketingRequest"
+      },
+      "BrandPlatform": {
+        "properties": {
+          "purpose": {
+            "type": "string",
+            "title": "Purpose"
+          },
+          "promise": {
+            "type": "string",
+            "title": "Promise"
+          },
+          "positioning": {
+            "type": "string",
+            "title": "Positioning"
+          },
+          "personality_traits": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Personality Traits"
+          },
+          "tone_of_voice": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Tone Of Voice"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "purpose",
+          "promise",
+          "positioning",
+          "personality_traits",
+          "tone_of_voice"
+        ],
+        "title": "BrandPlatform"
+      },
+      "BrandPreferences": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "title": "Language",
+            "default": "es"
+          },
+          "forbidden_terms": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Forbidden Terms"
+          },
+          "tone_keywords": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Tone Keywords"
+          },
+          "visual_preferences": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Visual Preferences"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "BrandPreferences"
+      },
+      "BudgetAllocation": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "title": "Category"
+          },
+          "channel": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Channel"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "percent": {
+            "type": "string",
+            "title": "Percent"
+          },
+          "rationale": {
+            "type": "string",
+            "title": "Rationale"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "category",
+          "channel",
+          "amount",
+          "percent",
+          "rationale",
+          "evidence_ids"
+        ],
+        "title": "BudgetAllocation"
+      },
+      "BudgetCalendarItem": {
+        "properties": {
+          "period": {
+            "type": "string",
+            "title": "Period"
+          },
+          "action": {
+            "type": "string",
+            "title": "Action"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "channel": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Channel"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "period",
+          "action",
+          "amount",
+          "channel"
+        ],
+        "title": "BudgetCalendarItem"
+      },
+      "BudgetedMarketingRequest": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Project Id"
+          },
+          "offering": {
+            "$ref": "#/components/schemas/Offering"
+          },
+          "mie": {
+            "$ref": "#/components/schemas/MIEContext"
+          },
+          "strategy": {
+            "$ref": "#/components/schemas/StrategyContext"
+          },
+          "operations": {
+            "$ref": "#/components/schemas/OperationsContext"
+          },
+          "brand_preferences": {
+            "$ref": "#/components/schemas/BrandPreferences"
+          },
+          "adapter_request": {
+            "$ref": "#/components/schemas/AdapterRequest"
+          },
+          "total_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Total Budget",
+            "examples": [
+              "12000.00"
+            ]
+          },
+          "currency": {
+            "type": "string",
+            "maxLength": 3,
+            "minLength": 3,
+            "title": "Currency",
+            "default": "USD"
+          },
+          "start_period": {
+            "type": "string",
+            "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+            "title": "Start Period",
+            "default": "2026-07"
+          },
+          "periods": {
+            "type": "integer",
+            "maximum": 24.0,
+            "minimum": 1.0,
+            "title": "Periods",
+            "default": 3
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "offering",
+          "mie",
+          "strategy",
+          "operations",
+          "total_budget"
+        ],
+        "title": "BudgetedMarketingRequest"
+      },
+      "ChannelObservation": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Name",
+            "examples": [
+              "Instagram"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Role",
+            "examples": [
+              "discovery"
+            ]
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "role",
+          "evidence_ids"
+        ],
+        "title": "ChannelObservation"
+      },
+      "ChannelPlanItem": {
+        "properties": {
+          "channel": {
+            "type": "string",
+            "title": "Channel"
+          },
+          "role": {
+            "type": "string",
+            "title": "Role"
+          },
+          "objective": {
+            "type": "string",
+            "title": "Objective"
+          },
+          "message_angle": {
+            "type": "string",
+            "title": "Message Angle"
+          },
+          "cadence": {
+            "type": "string",
+            "title": "Cadence"
+          },
+          "kpis": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Kpis"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "channel",
+          "role",
+          "objective",
+          "message_angle",
+          "cadence",
+          "kpis",
+          "evidence_ids"
+        ],
+        "title": "ChannelPlanItem"
+      },
+      "ChannelPlanResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "channels": {
+            "items": {
+              "$ref": "#/components/schemas/ChannelPlanItem"
+            },
+            "type": "array",
+            "title": "Channels"
+          },
+          "calendar_actions": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Calendar Actions"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "channels",
+          "calendar_actions",
+          "market_basis"
+        ],
+        "title": "ChannelPlanResponse"
+      },
+      "Competitor": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Name"
+          },
+          "positioning": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Positioning"
+          },
+          "strengths": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Strengths"
+          },
+          "weaknesses": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Weaknesses"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "positioning",
+          "evidence_ids"
+        ],
+        "title": "Competitor"
+      },
+      "Evidence": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Id",
+            "examples": [
+              "MIE-EV-001"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Source",
+            "examples": [
+              "interviews:segment-a"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Summary"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "source",
+          "summary"
+        ],
+        "title": "Evidence"
+      },
+      "EvidenceClaim": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Text"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text",
+          "evidence_ids"
+        ],
+        "title": "EvidenceClaim"
+      },
+      "FinancialHandoffResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "destination_engine": {
+            "type": "string",
+            "const": "simuladorPRO",
+            "title": "Destination Engine",
+            "default": "simuladorPRO"
+          },
+          "payload_type": {
+            "type": "string",
+            "const": "marketing_budget",
+            "title": "Payload Type",
+            "default": "marketing_budget"
+          },
+          "currency": {
+            "type": "string",
+            "title": "Currency"
+          },
+          "total_budget": {
+            "type": "string",
+            "title": "Total Budget"
+          },
+          "lines": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Lines"
+          },
+          "assumptions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Assumptions"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "currency",
+          "total_budget",
+          "lines",
+          "assumptions",
+          "market_basis"
+        ],
+        "title": "FinancialHandoffResponse"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "IdentityBriefResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "value_proposition": {
+            "$ref": "#/components/schemas/ValueProposition"
+          },
+          "brand_platform": {
+            "$ref": "#/components/schemas/BrandPlatform"
+          },
+          "visual_guidelines": {
+            "$ref": "#/components/schemas/VisualGuidelines"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "value_proposition",
+          "brand_platform",
+          "visual_guidelines",
+          "market_basis"
+        ],
+        "title": "IdentityBriefResponse"
+      },
+      "LogoBrief": {
+        "properties": {
+          "concept": {
+            "type": "string",
+            "title": "Concept"
+          },
+          "symbol_direction": {
+            "type": "string",
+            "title": "Symbol Direction"
+          },
+          "typography": {
+            "type": "string",
+            "title": "Typography"
+          },
+          "color_use": {
+            "type": "string",
+            "title": "Color Use"
+          },
+          "usage_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Usage Notes"
+          },
+          "do_not_use": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Do Not Use"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "concept",
+          "symbol_direction",
+          "typography",
+          "color_use",
+          "usage_notes",
+          "do_not_use",
+          "evidence_ids"
+        ],
+        "title": "LogoBrief"
+      },
+      "LogoBriefsResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "image_generation_executed": {
+            "type": "boolean",
+            "const": false,
+            "title": "Image Generation Executed",
+            "default": false
+          },
+          "adapter_enabled": {
+            "type": "boolean",
+            "title": "Adapter Enabled"
+          },
+          "briefs": {
+            "items": {
+              "$ref": "#/components/schemas/LogoBrief"
+            },
+            "type": "array",
+            "title": "Briefs"
+          },
+          "adapter_payloads": {
+            "items": {
+              "$ref": "#/components/schemas/AdapterPayload"
+            },
+            "type": "array",
+            "title": "Adapter Payloads"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "adapter_enabled",
+          "briefs",
+          "adapter_payloads",
+          "market_basis"
+        ],
+        "title": "LogoBriefsResponse"
+      },
+      "MIEContext": {
+        "properties": {
+          "source_engine": {
+            "type": "string",
+            "const": "market-intelligence-engine",
+            "title": "Source Engine",
+            "default": "market-intelligence-engine"
+          },
+          "market_summary": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Market Summary"
+          },
+          "geography": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Geography"
+          },
+          "target_segments": {
+            "items": {
+              "$ref": "#/components/schemas/MarketSegment"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Target Segments"
+          },
+          "customer_pains": {
+            "items": {
+              "$ref": "#/components/schemas/EvidenceClaim"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Customer Pains"
+          },
+          "competitors": {
+            "items": {
+              "$ref": "#/components/schemas/Competitor"
+            },
+            "type": "array",
+            "title": "Competitors"
+          },
+          "channels_observed": {
+            "items": {
+              "$ref": "#/components/schemas/ChannelObservation"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Channels Observed"
+          },
+          "evidence": {
+            "items": {
+              "$ref": "#/components/schemas/Evidence"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Evidence"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "market_summary",
+          "geography",
+          "target_segments",
+          "customer_pains",
+          "channels_observed",
+          "evidence"
+        ],
+        "title": "MIEContext"
+      },
+      "MarketBasis": {
+        "properties": {
+          "source_engines": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Source Engines"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Ids"
+          },
+          "market_summary": {
+            "type": "string",
+            "title": "Market Summary"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_engines",
+          "evidence_ids",
+          "market_summary"
+        ],
+        "title": "MarketBasis"
+      },
+      "MarketSegment": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Name"
+          },
+          "needs": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Needs"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "needs",
+          "evidence_ids"
+        ],
+        "title": "MarketSegment"
+      },
+      "MarketingAuditRequest": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Project Id"
+          },
+          "offering": {
+            "$ref": "#/components/schemas/Offering"
+          },
+          "mie": {
+            "$ref": "#/components/schemas/MIEContext"
+          },
+          "strategy": {
+            "$ref": "#/components/schemas/StrategyContext"
+          },
+          "operations": {
+            "$ref": "#/components/schemas/OperationsContext"
+          },
+          "brand_preferences": {
+            "$ref": "#/components/schemas/BrandPreferences"
+          },
+          "adapter_request": {
+            "$ref": "#/components/schemas/AdapterRequest"
+          },
+          "total_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Budget"
+          },
+          "currency": {
+            "type": "string",
+            "maxLength": 3,
+            "minLength": 3,
+            "title": "Currency",
+            "default": "USD"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "offering",
+          "mie",
+          "strategy",
+          "operations"
+        ],
+        "title": "MarketingAuditRequest"
+      },
+      "MarketingMixElement": {
+        "properties": {
+          "p": {
+            "type": "string",
+            "title": "P"
+          },
+          "decision": {
+            "type": "string",
+            "title": "Decision"
+          },
+          "rationale": {
+            "type": "string",
+            "title": "Rationale"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "p",
+          "decision",
+          "rationale",
+          "evidence_ids"
+        ],
+        "title": "MarketingMixElement"
+      },
+      "MarketingMixResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "offering_type": {
+            "$ref": "#/components/schemas/OfferingType"
+          },
+          "mix_model": {
+            "type": "string",
+            "enum": [
+              "4P",
+              "7P"
+            ],
+            "title": "Mix Model"
+          },
+          "mix": {
+            "items": {
+              "$ref": "#/components/schemas/MarketingMixElement"
+            },
+            "type": "array",
+            "title": "Mix"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "offering_type",
+          "mix_model",
+          "mix",
+          "market_basis"
+        ],
+        "title": "MarketingMixResponse"
+      },
+      "NameOption": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "rationale": {
+            "type": "string",
+            "title": "Rationale"
+          },
+          "positioning_angle": {
+            "type": "string",
+            "title": "Positioning Angle"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence Ids"
+          },
+          "risk_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Risk Notes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "rationale",
+          "positioning_angle",
+          "evidence_ids",
+          "risk_notes"
+        ],
+        "title": "NameOption"
+      },
+      "NameOptionsResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          },
+          "options": {
+            "items": {
+              "$ref": "#/components/schemas/NameOption"
+            },
+            "type": "array",
+            "title": "Options"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "market_basis",
+          "options"
+        ],
+        "title": "NameOptionsResponse"
+      },
+      "Offering": {
+        "properties": {
+          "type": {
+            "$ref": "#/components/schemas/OfferingType"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Description"
+          },
+          "price_band": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price Band"
+          },
+          "lifecycle_stage": {
+            "type": "string",
+            "title": "Lifecycle Stage",
+            "default": "launch"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "type",
+          "description"
+        ],
+        "title": "Offering"
+      },
+      "OfferingType": {
+        "type": "string",
+        "enum": [
+          "product",
+          "service"
+        ],
+        "title": "OfferingType"
+      },
+      "OperationsContext": {
+        "properties": {
+          "source_engine": {
+            "type": "string",
+            "const": "operations-feasibility-engine",
+            "title": "Source Engine",
+            "default": "operations-feasibility-engine"
+          },
+          "delivery_model": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Delivery Model"
+          },
+          "capacity": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Capacity"
+          },
+          "geographic_scope": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Geographic Scope"
+          },
+          "operational_constraints": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Operational Constraints"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "delivery_model",
+          "capacity",
+          "geographic_scope"
+        ],
+        "title": "OperationsContext"
+      },
+      "PromoBudgetResponse": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Service",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "currency": {
+            "type": "string",
+            "title": "Currency"
+          },
+          "total_budget": {
+            "type": "string",
+            "title": "Total Budget"
+          },
+          "allocations": {
+            "items": {
+              "$ref": "#/components/schemas/BudgetAllocation"
+            },
+            "type": "array",
+            "title": "Allocations"
+          },
+          "calendar": {
+            "items": {
+              "$ref": "#/components/schemas/BudgetCalendarItem"
+            },
+            "type": "array",
+            "title": "Calendar"
+          },
+          "simuladorpro_handoff_preview": {
+            "$ref": "#/components/schemas/SimuladorProBudgetPreview"
+          },
+          "market_basis": {
+            "$ref": "#/components/schemas/MarketBasis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "currency",
+          "total_budget",
+          "allocations",
+          "calendar",
+          "simuladorpro_handoff_preview",
+          "market_basis"
+        ],
+        "title": "PromoBudgetResponse"
+      },
+      "SimuladorProBudgetPreview": {
+        "properties": {
+          "destination_engine": {
+            "type": "string",
+            "const": "simuladorPRO",
+            "title": "Destination Engine",
+            "default": "simuladorPRO"
+          },
+          "source_engine": {
+            "type": "string",
+            "const": "brand-marketing-engine",
+            "title": "Source Engine",
+            "default": "brand-marketing-engine"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "currency": {
+            "type": "string",
+            "title": "Currency"
+          },
+          "total_budget": {
+            "type": "string",
+            "title": "Total Budget"
+          },
+          "budget_lines": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Budget Lines"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "project_id",
+          "currency",
+          "total_budget",
+          "budget_lines"
+        ],
+        "title": "SimuladorProBudgetPreview"
+      },
+      "StrategyContext": {
+        "properties": {
+          "source_engine": {
+            "type": "string",
+            "const": "strategy-business-engine",
+            "title": "Source Engine",
+            "default": "strategy-business-engine"
+          },
+          "business_model": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Business Model"
+          },
+          "strategic_objectives": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Strategic Objectives"
+          },
+          "differentiators": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Differentiators"
+          },
+          "constraints": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Constraints"
+          },
+          "growth_thesis": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Growth Thesis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "business_model",
+          "strategic_objectives",
+          "differentiators",
+          "growth_thesis"
+        ],
+        "title": "StrategyContext"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "ValueProposition": {
+        "properties": {
+          "target_segment": {
+            "type": "string",
+            "title": "Target Segment"
+          },
+          "customer_problem": {
+            "type": "string",
+            "title": "Customer Problem"
+          },
+          "commercial_promise": {
+            "type": "string",
+            "title": "Commercial Promise"
+          },
+          "proof_points": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Proof Points"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "target_segment",
+          "customer_problem",
+          "commercial_promise",
+          "proof_points"
+        ],
+        "title": "ValueProposition"
+      },
+      "VisualGuidelines": {
+        "properties": {
+          "palette": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Palette"
+          },
+          "typography_direction": {
+            "type": "string",
+            "title": "Typography Direction"
+          },
+          "imagery_direction": {
+            "type": "string",
+            "title": "Imagery Direction"
+          },
+          "accessibility_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Accessibility Notes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "palette",
+          "typography_direction",
+          "imagery_direction",
+          "accessibility_notes"
+        ],
+        "title": "VisualGuidelines"
+      }
+    }
+  }
+}

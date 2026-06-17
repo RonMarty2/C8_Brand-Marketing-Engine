@@ -1,0 +1,108 @@
+{
+  "project_id": "b2b-ai-workshop",
+  "offering": {
+    "type": "service",
+    "name": "AI adoption workshop",
+    "description": "Consulting service that helps small companies adopt practical AI workflows",
+    "price_band": "premium accessible",
+    "lifecycle_stage": "launch"
+  },
+  "mie": {
+    "source_engine": "market-intelligence-engine",
+    "market_summary": "MIE identified small companies that want AI productivity gains but lack internal implementation confidence.",
+    "geography": "United States SMB market",
+    "target_segments": [
+      {
+        "name": "operations-led small companies",
+        "needs": [
+          "clear AI use cases",
+          "low-risk implementation",
+          "training for non-technical teams"
+        ],
+        "evidence_ids": ["MIE-EV-101"]
+      }
+    ],
+    "customer_pains": [
+      {
+        "text": "they see AI potential but do not know which workflow to implement first",
+        "evidence_ids": ["MIE-EV-102"]
+      }
+    ],
+    "competitors": [
+      {
+        "name": "PromptOps Academy",
+        "positioning": "generic AI training",
+        "strengths": ["clear course packaging"],
+        "weaknesses": ["limited operational customization"],
+        "evidence_ids": ["MIE-EV-103"]
+      }
+    ],
+    "channels_observed": [
+      {
+        "name": "LinkedIn",
+        "role": "discovery",
+        "evidence_ids": ["MIE-EV-104"]
+      },
+      {
+        "name": "webinar",
+        "role": "conversion",
+        "evidence_ids": ["MIE-EV-105"]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "MIE-EV-101",
+        "source": "MIE SMB segment analysis",
+        "summary": "Operations-led SMBs seek practical AI productivity improvements."
+      },
+      {
+        "id": "MIE-EV-102",
+        "source": "MIE buyer interviews",
+        "summary": "Buyers struggle to select the first AI workflow."
+      },
+      {
+        "id": "MIE-EV-103",
+        "source": "MIE competitor review",
+        "summary": "Generic AI courses are available but weak in operational customization."
+      },
+      {
+        "id": "MIE-EV-104",
+        "source": "MIE channel analysis",
+        "summary": "LinkedIn is a discovery channel for SMB professional services."
+      },
+      {
+        "id": "MIE-EV-105",
+        "source": "MIE funnel scan",
+        "summary": "Webinars help convert high-consideration B2B services."
+      }
+    ]
+  },
+  "strategy": {
+    "source_engine": "strategy-business-engine",
+    "business_model": "consulting service",
+    "strategic_objectives": [
+      "sell a focused entry workshop",
+      "convert workshops into implementation retainers"
+    ],
+    "differentiators": [
+      "workflow-first AI adoption",
+      "plain-language implementation roadmap"
+    ],
+    "constraints": ["limited consultant availability"],
+    "growth_thesis": "use a workshop as a low-risk entry point for longer implementation engagements"
+  },
+  "operations": {
+    "source_engine": "operations-feasibility-engine",
+    "delivery_model": "remote workshop plus follow-up implementation roadmap",
+    "capacity": "eight workshops per month",
+    "geographic_scope": "remote-first United States",
+    "operational_constraints": ["calendar slots must be pre-qualified"]
+  },
+  "brand_preferences": {
+    "language": "en",
+    "forbidden_terms": ["PromptOps"],
+    "tone_keywords": ["clear", "practical", "trustworthy"],
+    "visual_preferences": ["premium", "simple"]
+  }
+}
+
